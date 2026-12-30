@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MOA, 산학지원팀 주간회의 시스템</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffd3de">
+<meta name="apple-mobile-web-app-title" content="MOA">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:title" content="MOA">
+<meta property="og:description" content="산학지원팀 주간회의 시스템">
+<meta property="og:image" content="https://ajou-iacf-support-code.github.io/moa/icon-512.png">
+<meta property="og:url" content="https://ajou-iacf-support-code.github.io/moa/">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#fff5f7;color:#0a2350;font-family:'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
+main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 20px}
+.moa{width:min(270px,72vw);height:auto;overflow:visible}
+.ey{transform-box:fill-box;transform-origin:center;animation:bnk 4.2s infinite}
+@keyframes bnk{0%,44%,48%,92%,96%,100%{transform:none}46%,94%{transform:scaleY(.08)}}
+h1{font-size:19px;margin:14px 0 2px}.en{font-size:12.5px;color:#0b5cb3;margin:0 0 26px}
+.dot{display:flex;gap:8px;justify-content:center;margin:0 0 12px}.dot i{width:11px;height:11px;border-radius:50%;background:#ff7d72;animation:hop 1.1s ease-in-out infinite}.dot i:nth-child(2){background:#0b5cb3;animation-delay:.15s}.dot i:nth-child(3){background:#ffd451;animation-delay:.3s}
+@keyframes hop{0%,60%,100%{transform:none}30%{transform:translateY(-9px)}}
+p{margin:0;font-size:15.5px;line-height:1.65}.s{color:#51637d;font-size:14px;margin-top:4px}
+.btn{display:inline-block;margin-top:14px;padding:13px 20px;border-radius:14px;background:#0b5cb3;color:#fff;font:inherit;font-size:16px;font-weight:700;text-decoration:none;border:0}
+.lnk{margin-top:30px;font-size:14px}a{color:#0b5cb3}
+#late,#other,#add{display:none}#late{margin-top:20px}
+.late #late{display:block}.other #other{display:block}.other #wait,.add #wait{display:none}.add #add{display:block}.add .lnk,.add #late,.add #other{display:none}
+#add{width:100%;max-width:520px;text-align:left}#add h2{font-size:18px;text-align:center;margin:0 0 14px}
+.c{background:#fff;border:2px solid #ffd3de;border-radius:18px;padding:16px 18px;margin-bottom:12px}.c h3{margin:0 0 6px;font-size:16px}.c ol{margin:0;padding-left:20px;font-size:15px;line-height:1.7}.c.me{border-color:#0b5cb3}
+.ic{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:16px;font-size:14.5px;color:#51637d}.ic img{width:56px;height:56px;border-radius:14px}
+#add .b{text-align:center}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+<svg class="moa" viewBox="6 0 292 122" role="img" aria-label="MOA" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="mb"><path d="M26 97V37L56 69L86 37V97" stroke="#142a80" stroke-width="35"/><path d="M26 97V37L56 69L86 37V97" stroke="#ff7d72" stroke-width="25"/><g class="ey"><circle cx="42" cy="55" r="4.6" fill="#142a80"/><circle cx="70" cy="55" r="4.6" fill="#142a80"/><circle cx="43.5" cy="53.4" r="1.5" fill="#fff"/><circle cx="71.5" cy="53.4" r="1.5" fill="#fff"/></g><path class="sm" d="M50 69q6 8 12 0" stroke="#142a80" stroke-width="3.5"/><ellipse cx="33" cy="66" rx="5" ry="3.5" fill="#ffc2bb"/><ellipse cx="79" cy="66" rx="5" ry="3.5" fill="#ffc2bb"/></g><g class="mb m2"><path d="M154 3c3 11 11 14 21 19 19 10 29 26 31 41l6-5c4 9 5 17 3 25-5 21-28 33-57 33s-52-12-57-33c-2-8-1-16 3-25l6 5c1-18 13-38 44-60z" fill="#005cac" stroke="#142a80" stroke-width="5"/><path d="M154 24c4 8 10 10 17 14 15 8 23 22 24 36l5-5c3 23-11 38-42 38s-45-15-42-38l5 5c0-17 9-34 33-50z" fill="#67a3d8"/><path d="M158 47c22 0 32 12 33 27 7 4 9 10 7 17-4 12-19 17-40 17s-36-5-40-17c-2-7 0-13 7-17 1-15 11-27 33-27z" fill="#feedbc" stroke="#142a80" stroke-width="4.5"/><g class="ey"><circle cx="144" cy="75" r="5" fill="#142a80"/><circle cx="172" cy="75" r="5" fill="#142a80"/><circle cx="145.5" cy="73.4" r="1.5" fill="#fff"/><circle cx="173.5" cy="73.4" r="1.5" fill="#fff"/></g><path d="M150 84q4 3 8 0q4 3 8 0c0 13-16 13-16 0z" fill="#142a80" stroke="#142a80" stroke-width="2.5"/><path d="M154 92q4-3 8 0q-4 4-8 0z" fill="#f48aa0"/><ellipse cx="131" cy="88" rx="7" ry="6" fill="#f7c4bd"/><ellipse cx="185" cy="88" rx="7" ry="6" fill="#f7c4bd"/><path d="M143 62l6-2M168 60l6 2" stroke="#fff" stroke-width="4"/></g><g class="mb m3"><path d="M216 97L247 36L278 97M231 80H263" stroke="#142a80" stroke-width="35"/><path d="M216 97L247 36L278 97M231 80H263" stroke="#ffd451" stroke-width="25"/><g class="ey"><circle cx="236" cy="59" r="4.6" fill="#142a80"/><circle cx="258" cy="59" r="4.6" fill="#142a80"/><circle cx="237.5" cy="57.4" r="1.5" fill="#fff"/><circle cx="259.5" cy="57.4" r="1.5" fill="#fff"/></g><path class="sm" d="M240 78q7 9 14 0" stroke="#142a80" stroke-width="3.5"/><ellipse cx="230" cy="73" rx="4.5" ry="3" fill="#ffab6b"/><ellipse cx="264" cy="73" rx="4.5" ry="3" fill="#ffab6b"/></g></svg>
+<h1>산학지원팀 주간회의 시스템</h1>
+<p class="en">Meeting Organizer for AJOU IACF Support Team</p>
+
+<div id="wait"><div class="dot" aria-hidden="true"><i></i><i></i><i></i></div><p role="status">회의자료 화면을 여는 중이에요</p><p class="s">아주대학교 구글 계정으로 로그인해야 할 수 있어요.</p></div>
+
+<!-- MOA 웹 앱 주소. 주소가 바뀌면 바로 아래 줄의 href 하나만 고치면 됩니다 -->
+<div id="late"><a class="btn" id="go" href="https://script.google.com/a/macros/ajou.ac.kr/s/AKfycbw4HjF1X7JgU-9eV0DoBoO5fGUx6zB8y6juKGGLq36qL6ViY0bEx63WHqrNgoQkPDx-/exec">여기를 눌러 열기</a><p class="s">파일을 열 수 없다고 나오면, 다른 구글 계정에서 로그아웃하고<br>학교 계정(@ajou.ac.kr)으로 다시 열어 주세요.</p></div>
+
+<div id="other"><p><b>이 브라우저에서는 구글 로그인이 막힐 수 있어요.</b></p><p class="s">크롬으로 열면 바로 보입니다.</p><a class="btn" id="chr" href="#">크롬으로 열기</a><p class="s"><a id="stay" href="#">여기에서 그냥 열기</a></p></div>
+
+<p class="lnk"><a href="#add" id="how">바탕화면이나 휴대폰에 치토 아이콘 추가하기</a></p>
+
+<div id="add"><h2>치토 아이콘 추가하기</h2><div class="ic"><img src="icon-192.png" alt="치토 아이콘"><span>이 화면을 연 채로 따라 하면 이 아이콘이 생깁니다.</span></div>
+<section class="c" id="pc"><h3>컴퓨터 (크롬)</h3><ol><li>오른쪽 위 점 세 개를 누릅니다.</li><li>「전송, 저장 및 공유」에서 「바로가기 만들기」를 누릅니다.</li><li>이름을 확인하고 「만들기」를 누릅니다.</li></ol></section>
+<section class="c" id="an"><h3>안드로이드폰 (크롬)</h3><ol><li>오른쪽 위 점 세 개를 누릅니다.</li><li>「홈 화면에 추가」를 누릅니다.</li><li>「설치」와 「바로가기 만들기」가 나오면 「바로가기 만들기」를 고릅니다.</li></ol></section>
+<section class="c" id="ip"><h3>아이폰 (사파리)</h3><ol><li>공유 버튼(네모에 위쪽 화살표)을 누릅니다.</li><li>「홈 화면에 추가」를 누릅니다.</li><li>「웹 앱으로 열기」가 보이면 끄고 「추가」를 누릅니다. 켜 두면 로그인을 따로 해야 할 수 있습니다.</li></ol></section>
+<p class="b"><button class="btn" id="open">MOA 열기</button></p></div>
+</main>
+<noscript><style>#late{display:block!important}#wait{display:none}</style></noscript>
+<script>
+/* 이 화면을 먼저 그린 뒤 MOA(구글 웹 앱)로 넘깁니다. 구글이 답할 때까지 이 화면이 보입니다 */
+var $=function(i){return document.getElementById(i)},B=document.body,U=$('go').href,UA=navigator.userAgent,t1,t2;
+var here=location.origin+location.pathname;
+function go(){t1=setTimeout(function(){location.replace(U)},30);t2=setTimeout(function(){B.className='late'},8000)}
+/* 아이콘 추가 안내: 넘어가지 않고 머뭅니다. 주소를 입구 주소로 되돌려 두어, 만든 아이콘은 바로 MOA 를 엽니다 */
+function add(e){if(e)e.preventDefault();clearTimeout(t1);clearTimeout(t2);if(window.stop&&e)window.stop();history.replaceState(null,'',location.pathname);B.className='add';
+  var k=/iPhone|iPad|iPod/.test(UA)?'ip':/Android/.test(UA)?'an':'pc',c=$(k);c.className='c me';c.parentNode.insertBefore(c,$('add').querySelector('.c'));scrollTo(0,0)}
+$('how').onclick=add;$('open').onclick=function(){B.className='';start()};$('stay').href=U;
+function start(){
+  /* 카카오톡 안에서 열면 구글 로그인이 막히므로 휴대폰의 기본 브라우저로 엽니다 */
+  if(/KAKAOTALK/i.test(UA)){B.className='other';$('chr').textContent='다른 브라우저로 열기';$('chr').href='kakaotalk://web/openExternal?url='+encodeURIComponent(here);location.href=$('chr').href;return}
+  /* 삼성 인터넷: 구글 계정이 여러 개 로그인돼 있으면 열리지 않을 수 있어 크롬을 권합니다 */
+  if(/SamsungBrowser/i.test(UA)){B.className='other';$('chr').href='intent://'+here.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(U)+';end';return}
+  go()}
+addEventListener('pageshow',function(e){if(e.persisted)B.className='late'});
+if(location.hash==='#add')add();else start();
+</script>
+</body>
+</html>
